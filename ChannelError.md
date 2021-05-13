@@ -1,7 +1,7 @@
 # ChannelError
 
 ``` swift
-public enum ChannelError
+public enum ChannelError 
 ```
 
 ## Properties
@@ -9,5 +9,5 @@ public enum ChannelError
 ### `invalidChannelOrdering`
 
 ``` swift
-let invalidChannelOrdering
+public static let invalidChannelOrdering    
 ```

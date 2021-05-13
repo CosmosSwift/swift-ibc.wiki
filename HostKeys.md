@@ -1,7 +1,15 @@
 # HostKeys
 
 ``` swift
-public enum HostKeys
+public enum HostKeys 
+```
+
+## Properties
+
+### `moduleName`
+
+``` swift
+public static let moduleName = "ibc"
 ```
 
 ## Methods
@@ -37,17 +45,17 @@ public enum HostKeys
 / ChannelKey returns the store key for a particular channel
 
 ``` swift
-public static func channelCapabilityPath(portId: String, channelId: String) -> String
+public static func channelCapabilityPath(portId: String, channelId: String) -> String 
 ```
 
 ### `portPath(portId:)`
 
 ``` swift
-public static func portPath(portId: String) -> String
+public static func portPath(portId: String) -> String 
 ```
 
 ### `parse(identifier:prefix:)`
 
 ``` swift
-public static func parse(identifier: String, prefix: String) throws -> UInt64
+public static func parse(identifier: String, prefix: String) throws -> UInt64 
 ```

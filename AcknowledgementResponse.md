@@ -1,7 +1,7 @@
 # AcknowledgementResponse
 
 ``` swift
-public enum AcknowledgementResponse
+public enum AcknowledgementResponse: Codable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public enum AcknowledgementResponse
 ### `init(from:)`
 
 ``` swift
-public init(from decoder: Decoder) throws
+public init(from decoder: Decoder) throws 
 ```
 
 ## Enumeration Cases
@@ -21,13 +21,13 @@ public init(from decoder: Decoder) throws
 ### `result`
 
 ``` swift
-case result(: Data)
+case result(Data)
 ```
 
 ### `error`
 
 ``` swift
-case error(: String)
+case error(String)
 ```
 
 ## Properties
@@ -35,7 +35,7 @@ case error(: String)
 ### `data`
 
 ``` swift
-var data: Data
+public var data: Data 
 ```
 
 ## Methods
@@ -43,5 +43,5 @@ var data: Data
 ### `encode(to:)`
 
 ``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder: Encoder) throws 
 ```

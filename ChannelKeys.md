@@ -1,7 +1,7 @@
 # ChannelKeys
 
 ``` swift
-public enum ChannelKeys
+public enum ChannelKeys 
 ```
 
 ## Methods
@@ -9,5 +9,5 @@ public enum ChannelKeys
 ### `parseChannelSequence(channelId:)`
 
 ``` swift
-public static func parseChannelSequence(channelId: String) throws -> UInt64
+public static func parseChannelSequence(channelId: String) throws -> UInt64 
 ```

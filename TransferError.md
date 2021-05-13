@@ -1,5 +1,5 @@
 # TransferError
 
 ``` swift
-public enum TransferError
+public enum TransferError 
 ```

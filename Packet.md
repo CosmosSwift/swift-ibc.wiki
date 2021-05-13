@@ -1,7 +1,7 @@
 # Packet
 
 ``` swift
-public struct Packet: Codable
+public struct Packet: Codable 
 ```
 
 ## Inheritance
@@ -13,29 +13,29 @@ public struct Packet: Codable
 ### `sourcePort`
 
 ``` swift
-let sourcePort: String
+public let sourcePort: String
 ```
 
 ### `sourceChannel`
 
 ``` swift
-let sourceChannel: String
+public let sourceChannel: String
 ```
 
 ### `destinationPort`
 
 ``` swift
-let destinationPort: String
+public let destinationPort: String
 ```
 
 ### `destinationChannel`
 
 ``` swift
-let destinationChannel: String
+public let destinationChannel: String
 ```
 
 ### `data`
 
 ``` swift
-let data: Data
+public let data: Data
 ```

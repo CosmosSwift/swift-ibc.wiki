@@ -1,7 +1,7 @@
 # HostError
 
 ``` swift
-public enum HostError
+public enum HostError 
 ```
 
 ## Properties
@@ -9,5 +9,5 @@ public enum HostError
 ### `invalidId`
 
 ``` swift
-let invalidId
+public static let invalidId 
 ```

@@ -1,7 +1,7 @@
 # CosmosError
 
 ``` swift
-public struct CosmosError: Swift.Error, Equatable
+public struct CosmosError: Swift.Error, Equatable 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public struct CosmosError: Swift.Error, Equatable
 ### `init(codespace:code:description:)`
 
 ``` swift
-public init(codespace: String, code: UInt32, description: String)
+public init(codespace: String, code: UInt32, description: String) 
 ```
 
 ## Methods
@@ -21,11 +21,11 @@ public init(codespace: String, code: UInt32, description: String)
 ### `register(codespace:code:description:)`
 
 ``` swift
-public static func register(codespace: String, code: UInt32, description: String) -> CosmosError
+public static func register(codespace: String, code: UInt32, description: String) -> CosmosError 
 ```
 
 ### `wrap(error:description:)`
 
 ``` swift
-static public func wrap(error: Swift.Error, description: String) -> Swift.Error
+static public func wrap(error: Swift.Error, description: String) -> Swift.Error 
 ```

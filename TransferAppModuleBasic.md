@@ -1,7 +1,7 @@
 # TransferAppModuleBasic
 
 ``` swift
-public class TransferAppModuleBasic: AppModuleBasic
+public class TransferAppModuleBasic: AppModuleBasic 
 ```
 
 ## Inheritance
@@ -13,7 +13,7 @@ public class TransferAppModuleBasic: AppModuleBasic
 ### `name`
 
 ``` swift
-var name: String
+public var name: String 
 ```
 
 ## Methods
@@ -21,17 +21,17 @@ var name: String
 ### `register(codec:)`
 
 ``` swift
-public func register(codec: Codec)
+public func register(codec: Codec) 
 ```
 
 ### `defaultGenesis()`
 
 ``` swift
-public func defaultGenesis() -> JSON?
+public func defaultGenesis() -> JSON? 
 ```
 
 ### `validateGenesis(json:)`
 
 ``` swift
-public func validateGenesis(json: JSON) throws
+public func validateGenesis(json: JSON) throws 
 ```

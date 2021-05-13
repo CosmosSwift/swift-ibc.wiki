@@ -1,7 +1,7 @@
 # PortError
 
 ``` swift
-public enum PortError
+public enum PortError 
 ```
 
 ## Properties
@@ -9,23 +9,23 @@ public enum PortError
 ### `portExists`
 
 ``` swift
-let portExists
+public static let portExists 
 ```
 
 ### `portNotFound`
 
 ``` swift
-let portNotFound
+public static let portNotFound 
 ```
 
 ### `invalidPort`
 
 ``` swift
-let invalidPort
+public static let invalidPort  
 ```
 
 ### `invalidRoute`
 
 ``` swift
-let invalidRoute
+public static let invalidRoute 
 ```

@@ -1,7 +1,7 @@
 # Acknowledgement
 
 ``` swift
-public struct Acknowledgement: Codable
+public struct Acknowledgement: Codable 
 ```
 
 ## Inheritance
@@ -13,13 +13,13 @@ public struct Acknowledgement: Codable
 ### `init(result:)`
 
 ``` swift
-init(result data: Data)
+init(result data: Data) 
 ```
 
 ### `init(error:)`
 
 ``` swift
-init(error: String)
+init(error: String) 
 ```
 
 ## Properties
@@ -27,13 +27,13 @@ init(error: String)
 ### `data`
 
 ``` swift
-var data: Data
+public var data: Data 
 ```
 
 ### `response`
 
 ``` swift
-let response: AcknowledgementResponse
+public let response: AcknowledgementResponse
 ```
 
 ## Methods
@@ -41,5 +41,5 @@ let response: AcknowledgementResponse
 ### `validateBasic()`
 
 ``` swift
-func validateBasic() throws
+func validateBasic() throws 
 ```
